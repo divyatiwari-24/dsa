@@ -36,3 +36,22 @@ int main() {
 
     return 0;
 }
+
+
+void moveZerosBrute(vector<int>& arr){
+    vector<int> temp;
+    //Store all the non-zero elements in the temp array
+    for(int i =0;i<arr.size();i++){
+        if(arr[i]!=0){
+            temp.push_back(arr[i]);
+        }
+    }
+    //Copy all the non-zero elements back
+    for(int i =0;i<temp.size();i++){
+        arr[i] = temp[i];
+    }
+    //Fill the remaining elements with 0
+    for(int i = temp.size();i<arr.size();i++){
+        arr[i] = 0;
+    }
+}

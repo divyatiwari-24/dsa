@@ -15,3 +15,6 @@ string twoSum(vector<int>& arr, int target) {
     }
     return "No";
 }
+
+//2nd variant: return indices also
+    
